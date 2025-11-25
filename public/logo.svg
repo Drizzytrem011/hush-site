@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SVG container embedding the existing PNG. 
+     NOTE: This is NOT a vectorized SVG — it's a raster PNG inside an SVG wrapper.
+     Replace the image href with a relative path like "/public/logo.png" when using in your web project. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid meet">
+  <image href="/mnt/data/1 logo branco hush.png" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid meet"/>
+</svg>
